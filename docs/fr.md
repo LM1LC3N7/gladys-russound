@@ -143,3 +143,5 @@ réseau local.
 - Utilité limitée en France, en Belgique et en Suisse : Russound est surtout
   installé en Amérique du Nord.
 - Jamais testé avec un vrai appareil : les vraies réponses peuvent différer.
+
+Russound et son logo sont des marques de Russound/FMP, Inc., utilisées ici seulement pour désigner les produits compatibles. Cette intégration est non officielle, sans lien avec Russound/FMP, Inc. ni approuvée par Russound/FMP, Inc.

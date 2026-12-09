@@ -218,3 +218,4 @@ up to date at the end of every milestone.
 - No secret, no account: no `secret` field, nothing to keep out of the logs
   but nothing to leak either; `/data` holds no personal data (addresses, zone
   and source names, MAC address of the controller, times).
+- Logo (2026-12-09): official, header of russound.com (Russound-new-white-logo-1.png, white, on a dark card); the site has only a privacy policy, no brand rules; owner Russound/FMP, Inc. read in the footer.

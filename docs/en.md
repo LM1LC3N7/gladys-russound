@@ -138,3 +138,5 @@ your local network.
 - Limited use in France, Belgium and Switzerland: Russound is mostly
   installed in North America.
 - Never tested with a real device: the real answers may differ.
+
+Russound and its logo are trademarks of Russound/FMP, Inc., used here only to name the compatible products. This integration is unofficial and is not affiliated with, endorsed or sponsored by Russound/FMP, Inc.

@@ -52,3 +52,5 @@ spaced reconnection, the command queue and budget, the volume cap on unmute
 and power on, the `/data` store and the handler wiring follow this
 integration of the same author, under the Apache License 2.0 of this
 repository.
+
+Russound and its logo are trademarks of Russound/FMP, Inc., used here only to name the compatible products. This integration is unofficial and is not affiliated with, endorsed or sponsored by Russound/FMP, Inc.
